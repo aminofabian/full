@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  db:
+    container_name: db
+    image: postgres:13
+    environment:
+      POSTGRES_USER: aminofab
+      POSTGRES_PASSWORD: Fabian123
+      POSTGRES_DB: aminofab_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:
